@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
             localStorage.setItem('access_token', response.access_token);
             
             // Показываем успешное сообщение
-            alert('Вход выполнен успешно!');
+            // alert('Вход выполнен успешно!');
             
             // Перенаправляем на страницу квизов
             window.location.href = '/index.html';
